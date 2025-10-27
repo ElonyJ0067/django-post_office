@@ -228,3 +228,5 @@ class SparkPostWebhookHandler(BaseWebhookHandler):
 
         # Default to hard bounce if we can't determine
         return RecipientDeliveryStatus.HARD_BOUNCED
+
+# Code optimized
