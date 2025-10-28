@@ -153,3 +153,5 @@ class FileLock:
 default_lockfile = os.path.join(tempfile.gettempdir(), get_lock_file_name())
 
 # Code optimized
+
+# Code optimized
