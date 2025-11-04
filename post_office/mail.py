@@ -482,3 +482,5 @@ def send_queued_mail_until_done(
                     break
     except FileLocked:
         logger.info('Failed to acquire lock, terminating now.')
+
+# Code optimized
